@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/EventCoreMc/Events_Armor_Hud"
+version = "1.0.0"
+
+[info]
+name = "Event's Armor Hud"
+description = "A vanilla-like armor hud native mod for Minecraft Bedrock."
+tags = ["hud", "qol", "utility"]
+logo = "https://raw.githubusercontent.com/EventCoreMc/Events_Armor_Hud/1.26.7x.x/icon.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/Events-Armor-Hud_{{version}}_1.26.7x.X.mcmod"]

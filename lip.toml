@@ -14,4 +14,4 @@ platform = "android-arm64"
 
 [[variants."".assets]]
 type = "mcmod"
-urls = ["https://{{id}}/releases/download/v{{version}}/Events-Armor-Hud_{{version}}_1.26.7x.X.mcmod"]
+urls = ["https://{{id}}/releases/download/v{{version}}/Events-armor-hud_{{version}}_1.26.7x.X.mcmod"]

@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/EventCoreMc/Events_Armor_Hud"
-version = "1.0.0"
+version = "1.0.1"
 
 [info]
 name = "Event's Armor Hud"
@@ -14,4 +14,4 @@ platform = "android-arm64"
 
 [[variants."".assets]]
 type = "mcmod"
-urls = ["https://{{id}}/releases/download/v{{version}}/Events-armor-hud_{{version}}_1.26.7x.X.mcmod"]
+urls = ["https://{{id}}/releases/download/v{{version}}/Events-armor-hud_{{version}}_1.26.7x.x.mcmod"]
